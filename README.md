@@ -10,7 +10,7 @@ I build event-driven backends in Go and Python and develop tools for engineers a
 
 - **Harness Automaton** — A framework for coordinating coding and QA agents. Specialized skills guide each agent through a task, from checking requirements to running tests in Docker via MCP. A Python scheduler resumes interrupted audits.
 - **Integration Test Framework** — A Go CLI that turns OpenAPI 3.0 and 3.1 specs into executable YAML tests. It creates prerequisite resources, passes IDs between requests, validates responses against JSON Schema, and replays scenarios locally or in CI.
-- **Closure Table** — A Go library for trees and directed acyclic graphs (DAGs) in PostgreSQL, MySQL, and SQLite. It stores direct edges and indexes ancestor–descendant pairs so applications can query entire subtrees without recursive SQL.
+- **[Closure Table](https://github.com/modernpacifist/closure-table)** — A Go library for trees and directed acyclic graphs (DAGs) in PostgreSQL, MySQL, and SQLite. It stores direct edges and indexes ancestor–descendant pairs so applications can query entire subtrees without recursive SQL.
 
 ## Engineering highlights
 
