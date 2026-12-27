@@ -17,7 +17,7 @@ I build event-driven backends in Go and Python. I also design frameworks for AI 
 
 | Area | Technologies and methods |
 | --- | --- |
-| Backend | Go, Python, FastAPI, Flask, REST, OpenAPI |
+| Backend | Go, Python, FastAPI, REST, OpenAPI |
 | AI agents | Codex, custom agent skills, MCP, Git worktrees, Docker |
 | Architecture | Domain-driven design, hexagonal architecture, event-driven systems |
 | Data and messaging | PostgreSQL, SQL query optimization, ClickHouse, Redis, Kafka, RabbitMQ |
